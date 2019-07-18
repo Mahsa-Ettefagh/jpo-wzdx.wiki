@@ -6,7 +6,7 @@ See the general landing page of Work Zone Data Working Group on GeoPlatform [her
 ***
 **Work Zone Data Specification**
 
-* v1.1 spec
+* [v1.1 spec](https://github.com/usdot-jpo-ode/jpo-wzdx/blob/master/full-spec/full-spec.md)
 ***
 
 
